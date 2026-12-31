@@ -2,7 +2,7 @@
 
 # Hi there, I'm Praveen S. Singh 👋
 
-**IT Department Head & School Administrator | Full-Stack ERP Developer | Founder @ AROVIA.AI**
+**Full-Stack ERP Developer | Founder @ AROVIA.AI**
 
 📍 Surat, Gujarat, India  
 Building scalable web applications, institutional ERPs, Tally integrations, and smart automation workflows for education & trust management.
@@ -93,7 +93,7 @@ Building scalable web applications, institutional ERPs, Tally integrations, and 
 
 ### 📫 Connect With Me
 
-- **Email:** [praveen.singh@sgossurat.org](mailto:praveen.singh@sgossurat.org)
+- **Email:** [contactus@arovia.ai](mailto:contactus@arovia.ai)
 - **Location:** Surat, Gujarat, India
 
 <div align="center">
